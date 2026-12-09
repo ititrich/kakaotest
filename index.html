@@ -168,13 +168,13 @@
   </header>
 
   <div class="meta-bar">
-    <span id="report-date">2026년 12월 8일 (화)</span>
+    <span id="report-date">2026년 12월 9일 (수)</span>
     <span>발행: 바이브리치 · 아이티리치</span>
   </div>
 
   <div class="lede">
-    <strong>오늘의 요약.</strong> ERP 코어 분야에서는 SAP가 12월 7일 글로벌 재무·관리 조직 개편을 발표했다. 2027년 2월부터 세바스티안 베렌트가 투자자관계(IR)까지 맡고, 알렉산드라 슈타이거는 신설 커머셜 파이낸스 조직과 SAP SE 독일 CFO를 맡는다. 같은 날 SAP 주가는 190유로 안팎에서 오르내렸다.
-    보안 분야에서는 오늘(8일)이 12월 정기 Security Patch Day다. 'Project Granite' 사고 이후 첫 정기 패치지만, 한국시간 8일 오전 기준 노트 목록은 아직 공개되지 않았다. 규제·거버넌스 분야에서는 12월 7일로 잡혔던 Celonis-SAP 반독점 재판이 열렸다는 보도가 없으며, 법원 기록상 재판 기일은 이미 2027년으로 옮겨진 상태다. 비즈니스 AI 분야에서는 SAP재팬이 재무·조달 등 핵심 업무용 표준 AI 에이전트의 일반 제공을 순차 시작했다.
+    <strong>오늘의 요약.</strong> 보안 분야에서는 12월 8일 정기 Security Patch Day가 열렸다. 'Project Granite' 사고 이후 첫 정기 패치로, SAP Commerce Cloud yForms(CVE-2026-120171)와 SAP BTP Kyma Runtime API Gateway(CVE-2026-120164) 등 인증 없이 악용 가능한 CVSS 10.0 취약점 두 건이 포함됐다. 집계 기준에 따라 신규 노트 수는 32~38건으로 보도가 엇갈린다.
+    ERP 코어 분야에서는 Bank of America가 SAP 목표주가를 244유로에서 247유로로 올리고 '매수'를 유지했다. 8일 SAP 주가는 장중 1.5% 오른 192.04유로까지 올랐다가 Xetra에서 190.94유로로 마감했다(aktiencheck.de 기준). 규제·거버넌스와 비즈니스 AI 분야에서는 최근 24~72시간 사이 새로 확인된 주요 뉴스가 없어 기존 기사를 유지한다.
   </div>
 
   <!-- ERP 코어 / 클라우드 전환 -->
@@ -184,6 +184,14 @@
       <h2>ERP 코어 · 클라우드 전환</h2>
       <span class="rule"></span>
     </div>
+
+    <article class="story">
+      <div class="story-date">2026.12.08</div>
+      <h3>BofA, SAP 목표주가 244→247유로 상향·'매수' 유지 — 8일 주가 장중 192유로대까지 올랐다가 190.94유로 마감</h3>
+      <p>ad-hoc-news에 따르면 Bank of America는 SAP 목표주가를 244유로에서 247유로로 올리고 투자의견 '매수(Buy)'를 유지했다. aktiencheck.de는 애널리스트 평균 목표주가를 약 244유로로 집계했다.
+      finanzen.ch에 따르면 SAP 주가는 12월 8일(화) 오후 1.5% 오른 192.04유로에 거래됐고 장중 최고가는 193.66유로였다. aktiencheck.de는 이날 Xetra 종가를 190.94유로로 전했다. 52주 최고가는 11월 5일의 219.65유로다. SAP는 2026년 연간 실적과 2027년 전망을 2027년 1월 28일 발표한다.</p>
+      <div class="source-link"><a href="https://www.ad-hoc-news.de/boerse/news/corporate-news/sap-aktie-bofa-hebt-kursziel-auf-247-euro-an-und-bleibt-bei-buy/70657062" target="_blank">ad-hoc-news →</a> · <a href="https://www.finanzen.ch/nachrichten/aktien/sap-aktie-kursbewegung-08-12-2026-1031803626" target="_blank">finanzen.ch →</a> · <a href="https://aktiencheck.de/artikel/sap-aktie-analyse" target="_blank">aktiencheck.de →</a></div>
+    </article>
 
     <article class="story">
       <div class="story-date">2026.12.07</div>
@@ -642,6 +650,14 @@
       <h2>보안 패치 · 취약점</h2>
       <span class="rule"></span>
     </div>
+
+    <article class="story">
+      <div class="story-date">2026.12.08 (Patch Day)</div>
+      <h3>12월 SAP Security Patch Day — Commerce Cloud·BTP Kyma에 인증 없이 악용 가능한 CVSS 10.0 취약점 2건 패치, 'Project Granite' 이후 첫 정기 패치</h3>
+      <p>SAP는 12월 8일 정기 Security Patch Day에서 보안 노트를 공개했다. 집계는 매체마다 다르다. SAP 공지 기준으로는 신규 보안 노트 32건과 GitHub 권고 2건이고, SecurityWeek는 노트·권고 38건에 취약점 61개로 집계했다. CVSS 10.0 취약점은 두 건으로, SAP Commerce Cloud yForms의 권한 검사 누락(CVE-2026-120171)과 SAP BTP Kyma Runtime API Gateway의 인가 우회(CVE-2026-120164)다. 둘 다 인증 없이 네트워크로 악용할 수 있다.
+      이 밖에 SAP GTS와 연동되는 SEEBURGER Business Integration Suite의 서버 측 템플릿 인젝션(CVE-2026-40477, 9.8), Cloud SDK for JavaScript OpenAPI Generator 코드 인젝션(CVE-2026-120166, 9.6), SAP HANA 네트워크 프로토콜 메모리 손상(CVE-2026-120172, 9.1), Web Dispatcher 메모리 손상(CVE-2026-120161, 9.0)이 고위험으로 분류됐다. 공개 시점에는 실제 악용이나 공개 PoC가 보고되지 않았다. 매체마다 수치가 다르므로 정확한 목록은 SAP 공식 페이지에서 확인해야 한다.</p>
+      <div class="source-link"><a href="https://support.sap.com/en/my-support/knowledge-base/security-notes-news/december-2026.html" target="_blank">SAP Support →</a> · <a href="https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/" target="_blank">SecurityWeek →</a> · <a href="https://redrays.io/blog/sap-security-patch-day-december-2026/" target="_blank">RedRays →</a> · <a href="https://www.rescana.com/post/sap-december-2026-patch-day-fixes-unauthenticated-commerce-cloud-and-hana-flaws-patch-now" target="_blank">Rescana →</a></div>
+    </article>
 
     <article class="story">
       <div class="story-date">2026.12.08 (Patch Day 당일)</div>
