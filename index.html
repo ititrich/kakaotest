@@ -168,13 +168,13 @@
   </header>
 
   <div class="meta-bar">
-    <span id="report-date">2026년 12월 19일 (토)</span>
+    <span id="report-date">2026년 12월 20일 (일)</span>
     <span>발행: 바이브리치 · 아이티리치</span>
   </div>
 
   <div class="lede">
-    <strong>오늘의 요약.</strong> 보안 분야에서는 SAP 보안 노트가 사상 최다 수준으로 늘었다는 보도가 나왔다. Reuters(onvista 게재)와 Handelsblatt는 14일 SAP가 11월 한 달에 보안 노트 42건을 내 월간 기록을 세웠고, 12월에도 지금까지 36건을 냈다고 전했다. 올해 누적은 273건으로 전년(217건)보다 약 4분의 1 많다. 대부분 온프레미스 제품용이다. 한편 SAP NetWeaver SAML 인증 우회 취약점(CVE-2026-120017, CVSS 10.0)에 대한 미국 CISA의 연방기관 패치 기한이 오늘(12월 19일)이다. 보안 노트 3849308을 아직 적용하지 않았다면 즉시 적용해야 한다.
-    ERP 코어 분야에서는 SAP 주가가 18일(금) 이틀째 올라 Xetra 오후 1.7% 오른 186.38유로에 거래됐고, 장중 고가는 186.74유로였다. 규제·거버넌스와 비즈니스 AI 분야는 최근 24~72시간 사이 새 뉴스가 확인되지 않아 기존 기사를 유지한다. Joule Studio 에이전트 런타임 무료 기간은 12월 31일 끝난다.
+    <strong>오늘의 요약.</strong> 보안 분야에서는 SAP NetWeaver SAML 인증 우회 취약점(CVE-2026-120017, CVSS 10.0)에 대한 미국 CISA의 연방기관 패치 기한(12월 19일)이 지났다. 기한 이후 새로 나온 공식 발표나 피해 규모 공개는 아직 확인되지 않았다. Onapsis는 12월 둘째 주부터 공격 시도를 관측했지만 로그인에 성공한 사례는 보고하지 않았다. 연방기관이 아닌 기업도 보안 노트 3849308을 아직 적용하지 않았다면 바로 적용하고, 쓰지 않는 외부 SAML 2.0 접근은 막아야 한다.
+    ERP 코어 분야에서는 SAP 주가가 18일(금) Xetra에서 약 2.1% 오른 187.20유로로 마감해 이틀 연속 올랐다. 장중 범위는 181.50~187.20유로였다. 주말이라 19일에는 거래가 없었다. 규제·거버넌스와 비즈니스 AI 분야는 최근 24~72시간 사이 새 뉴스가 확인되지 않아 기존 기사를 유지한다. Joule Studio 에이전트 런타임 무료 기간은 12월 31일 끝난다.
   </div>
 
   <!-- ERP 코어 / 클라우드 전환 -->
@@ -184,6 +184,14 @@
       <h2>ERP 코어 · 클라우드 전환</h2>
       <span class="rule"></span>
     </div>
+
+    <article class="story">
+      <div class="story-date">2026.12.18 (종가)</div>
+      <h3>SAP 주가 18일 Xetra 187.20유로 마감, 약 2.1% 상승 — 이틀 연속 올라 장중 고가로 마감 · 52주 최고가보다는 약 15% 낮아</h3>
+      <p>ariva와 boerse.de 시세에 따르면 SAP 주가는 12월 18일(금) Xetra에서 187.20유로로 마감해 전일보다 약 2.11% 올랐다. 장중 저가는 181.50유로, 고가는 187.20유로로 장 마감가가 그날 최고가였다. Tradegate에서는 187.00유로(+2.28%)였다. 19일은 토요일이라 Xetra 거래가 없었다.
+      주가는 52주 최고가(약 219.55유로)보다 약 15% 낮다. 자료 제공처마다 수치가 조금씩 다르므로 정확한 값은 거래소나 증권사에서 확인하는 것이 좋다. SAP는 2026년 연간 실적을 2027년 1월 28일 발표한다.</p>
+      <div class="source-link"><a href="https://www.ariva.de/aktien/sap-se-aktie" target="_blank">ariva →</a> · <a href="https://www.boerse.de/aktien/SAP-Aktie/DE0007164600" target="_blank">boerse.de →</a> · <a href="https://www.wallstreet-online.de/aktien/sap-aktie" target="_blank">wallstreet-online →</a></div>
+    </article>
 
     <article class="story">
       <div class="story-date">2026.12.18</div>
@@ -762,6 +770,14 @@
       <h2>보안 패치 · 취약점</h2>
       <span class="rule"></span>
     </div>
+
+    <article class="story">
+      <div class="story-date">2026.12.20 (KST)</div>
+      <h3>CVE-2026-120017 CISA 패치 기한(12월 19일) 경과 — 기한 이후 새 공식 발표 없어, 미적용 시스템은 보안 노트 3849308 즉시 적용 필요</h3>
+      <p>미국 CISA가 SAP NetWeaver AS ABAP·ABAP Platform의 SAML 2.0 인증 우회 취약점 CVE-2026-120017(CVSS 10.0)을 KEV 목록에 올리며 연방 민간기관에 준 패치 기한 12월 19일이 지났다. 이 의무는 연방 민간기관에만 적용되지만, CISA는 모든 조직에 KEV 취약점을 우선 조치하라고 권고한다. 20일 오전(KST)까지 기한 이후 새로 나온 공식 발표나 피해 규모 공개는 확인되지 않았다.
+      Help Net Security와 BleepingComputer 등에 따르면 Onapsis는 12월 둘째 주부터 SAML 메타데이터 조회, Fiori 런치패드 요청, 위조 SAML 응답 전송이 잇따르는 공격을 관측했다. 다만 로그인에 성공한 사례는 보고하지 않았다. 공격 주체와 피해 기관 수는 공개되지 않았다. SAP는 별도 우회책이 없다며 보안 노트 3849308 적용을 권고하고, 쓰지 않는 외부 SAML 2.0 접근은 막으라고 안내한다.</p>
+      <div class="source-link"><a href="https://helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability" target="_blank">Help Net Security →</a> · <a href="https://bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks" target="_blank">BleepingComputer →</a> · <a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/amp/" target="_blank">SecurityWeek →</a> · <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" target="_blank">The Hacker News →</a></div>
+    </article>
 
     <article class="story">
       <div class="story-date">2026.12.14 ~ 12.18</div>
