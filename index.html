@@ -168,13 +168,13 @@
   </header>
 
   <div class="meta-bar">
-    <span id="report-date">2026년 12월 20일 (일)</span>
+    <span id="report-date">2026년 12월 21일 (월)</span>
     <span>발행: 바이브리치 · 아이티리치</span>
   </div>
 
   <div class="lede">
-    <strong>오늘의 요약.</strong> 보안 분야에서는 SAP NetWeaver SAML 인증 우회 취약점(CVE-2026-120017, CVSS 10.0)에 대한 미국 CISA의 연방기관 패치 기한(12월 19일)이 지났다. 기한 이후 새로 나온 공식 발표나 피해 규모 공개는 아직 확인되지 않았다. Onapsis는 12월 둘째 주부터 공격 시도를 관측했지만 로그인에 성공한 사례는 보고하지 않았다. 연방기관이 아닌 기업도 보안 노트 3849308을 아직 적용하지 않았다면 바로 적용하고, 쓰지 않는 외부 SAML 2.0 접근은 막아야 한다.
-    ERP 코어 분야에서는 SAP 주가가 18일(금) Xetra에서 약 2.1% 오른 187.20유로로 마감해 이틀 연속 올랐다. 장중 범위는 181.50~187.20유로였다. 주말이라 19일에는 거래가 없었다. 규제·거버넌스와 비즈니스 AI 분야는 최근 24~72시간 사이 새 뉴스가 확인되지 않아 기존 기사를 유지한다. Joule Studio 에이전트 런타임 무료 기간은 12월 31일 끝난다.
+    <strong>오늘의 요약.</strong> 보안 분야에서는 SAP NetWeaver SAML 인증 우회 취약점(CVE-2026-120017, CVSS 10.0)에 대한 미국 CISA의 연방기관 패치 기한(12월 19일)이 지난 뒤 주말 동안에도 새 공식 발표나 피해 규모 공개는 확인되지 않았다. Cloud Security Alliance는 실제 공격 정황이 아직 Onapsis 한 곳의 관측에 기대고 있다고 짚었다. 보안 노트 3849308을 아직 적용하지 않았다면 바로 적용하고, 11월 10일 이후 /sap/saml2/ 경로 로그를 점검하는 것이 좋다. 다음 SAP Security Patch Day는 2027년 1월 12일(화)이다.
+    ERP 코어 분야에서는 브라질 엔지니어링·에너지 기업 CEEC가 7개 법인을 12주 만에 SAP Cloud ERP로 옮겨 브라질 첫 SAP GROW Fast 고객이 됐다는 사례가 새로 소개됐다. SAP 주가는 18일(금) Xetra 187.20유로 마감 이후 주말이라 거래가 없었다. 규제·거버넌스와 비즈니스 AI 분야는 최근 24~72시간 사이 새 뉴스가 확인되지 않아 기존 기사를 유지한다. Joule Studio 에이전트 런타임 무료 기간은 열흘 뒤인 12월 31일 끝난다.
   </div>
 
   <!-- ERP 코어 / 클라우드 전환 -->
@@ -184,6 +184,14 @@
       <h2>ERP 코어 · 클라우드 전환</h2>
       <span class="rule"></span>
     </div>
+
+    <article class="story">
+      <div class="story-date">2026.12.15</div>
+      <h3>브라질 CEEC, 7개 법인 12주 만에 SAP Cloud ERP로 이전 — 브라질 첫 SAP GROW Fast 고객 · 태양광 발전소 3곳 인수 등 성장 대응</h3>
+      <p>SAPinsider와 SAP 뉴스센터에 따르면 브라질 엔지니어링·에너지 기업 CEEC는 7개 법인을 SAP Cloud ERP로 옮기는 프로젝트를 12주 만에 마치고 2026년 8월 3일 가동을 시작했다. SAP는 CEEC를 브라질의 첫 SAP GROW Fast 고객이라고 소개했다. 태양광 발전소 3곳 인수 등 빠른 성장이 전환의 배경으로 꼽혔다.
+      프로젝트는 SAP 파트너 Exed Consulting과 함께 진행했으며, Exed는 매입 세금계산서를 처리하는 인보이스 에이전트를 제공했다. CEEC 전문 인력, Exed의 SAP 인증 패키지 솔루션, SAP GROW Fast 서비스를 결합한 방식이다. '브라질 최초'라는 표현은 SAP 측 설명이며 독립적으로 확인된 내용은 아니다.</p>
+      <div class="source-link"><a href="https://sapinsider.org/articles/ceec-brazil-sap-cloud-erp-sap-grow-fast/" target="_blank">SAPinsider →</a> · <a href="https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast" target="_blank">SAP News →</a></div>
+    </article>
 
     <article class="story">
       <div class="story-date">2026.12.18 (종가)</div>
@@ -772,11 +780,11 @@
     </div>
 
     <article class="story">
-      <div class="story-date">2026.12.20 (KST)</div>
-      <h3>CVE-2026-120017 CISA 패치 기한(12월 19일) 경과 — 기한 이후 새 공식 발표 없어, 미적용 시스템은 보안 노트 3849308 즉시 적용 필요</h3>
-      <p>미국 CISA가 SAP NetWeaver AS ABAP·ABAP Platform의 SAML 2.0 인증 우회 취약점 CVE-2026-120017(CVSS 10.0)을 KEV 목록에 올리며 연방 민간기관에 준 패치 기한 12월 19일이 지났다. 이 의무는 연방 민간기관에만 적용되지만, CISA는 모든 조직에 KEV 취약점을 우선 조치하라고 권고한다. 20일 오전(KST)까지 기한 이후 새로 나온 공식 발표나 피해 규모 공개는 확인되지 않았다.
-      Help Net Security와 BleepingComputer 등에 따르면 Onapsis는 12월 둘째 주부터 SAML 메타데이터 조회, Fiori 런치패드 요청, 위조 SAML 응답 전송이 잇따르는 공격을 관측했다. 다만 로그인에 성공한 사례는 보고하지 않았다. 공격 주체와 피해 기관 수는 공개되지 않았다. SAP는 별도 우회책이 없다며 보안 노트 3849308 적용을 권고하고, 쓰지 않는 외부 SAML 2.0 접근은 막으라고 안내한다.</p>
-      <div class="source-link"><a href="https://helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability" target="_blank">Help Net Security →</a> · <a href="https://bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks" target="_blank">BleepingComputer →</a> · <a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/amp/" target="_blank">SecurityWeek →</a> · <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" target="_blank">The Hacker News →</a></div>
+      <div class="story-date">2026.12.21 (KST)</div>
+      <h3>CVE-2026-120017 CISA 패치 기한(12월 19일) 지나고 주말에도 새 공식 발표 없어 — CSA "공격 정황은 아직 Onapsis 단독 관측" · 보안 노트 3849308 즉시 적용 필요</h3>
+      <p>미국 CISA가 SAP NetWeaver AS ABAP·ABAP Platform의 SAML 2.0 인증 우회 취약점 CVE-2026-120017(CVSS 10.0)을 12월 16일 KEV 목록에 올리며 연방 민간기관에 준 패치 기한 12월 19일이 지났다. 21일 오전(KST)까지 주말 사이 새로 나온 공식 발표나 피해 규모 공개는 확인되지 않았다. 이 의무는 연방 민간기관에만 적용되지만, CISA는 모든 조직에 KEV 취약점을 우선 조치하라고 권고한다.
+      Onapsis는 12월 둘째 주부터 SAML 메타데이터와 Fiori 런치패드를 조회한 뒤 서명 없는 위조 SAML 응답으로 DDIC·SAP* 계정 로그인을 시도하는 자동화 공격을 관측했다. 공격 대상 기관 수나 성공 여부는 공개하지 않았다. Cloud Security Alliance 연구 노트는 12월 18일 기준 다른 관측 기관의 공개 보고가 없어 실제 공격 정황이 Onapsis 한 곳의 관측에 기대고 있다고 짚었다. SAP는 별도 우회책이 없다며 11월 10일 배포한 보안 노트 3849308 적용을 권고한다. 2차 자료들은 /sap/saml2/ 경로 접근 제한과 11월 10일 이후 로그 점검도 권한다. 다음 SAP Security Patch Day는 2027년 1월 12일(화)이다.</p>
+      <div class="source-link"><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-sap-netweaver-cve-2026-120017-saml-bypass/" target="_blank">Cloud Security Alliance →</a> · <a href="https://www.sophos.com/en-us/vulnerability-advisories/cve-2026-120017" target="_blank">Sophos →</a> · <a href="https://helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability" target="_blank">Help Net Security →</a> · <a href="https://bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks" target="_blank">BleepingComputer →</a> · <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" target="_blank">The Hacker News →</a></div>
     </article>
 
     <article class="story">
